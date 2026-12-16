@@ -1,4 +1,4 @@
-# SapaKreator
+# Saweria
 
 ## Deskripsi Proyek
 
@@ -82,4 +82,14 @@ Setelah mengimpor `database/sapakreator_db.sql`, Anda dapat langsung masuk mengg
 ## Screenshot Tampilan Website
 
 ###1.halaman login
+[halaman utama](screenshots/login.png)
+
+###2.dashboard
+[halaman kreator](screenshots/dashboard.png)
+
+###3.dukungan masuk
+[donate](screenshots/dukunganmasuk.png)
+
+###4.dashboard admin
+[halaman admin](screenshots/admin.png)
 
