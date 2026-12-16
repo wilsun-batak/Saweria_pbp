@@ -70,14 +70,6 @@
    - **Menggunakan XAMPP (Apache):**
      Pastikan modul **Apache** dan **MySQL** berstatus *Running* di XAMPP Control Panel. Aplikasi dapat diakses di `http://localhost/UAS/`.
 
-   - **Alternatif menggunakan PHP Built-in Server:**
-
-     ```bash
-     php -S localhost:8000
-     ```
-
-     Aplikasi dapat diakses di `http://localhost:8000`.
-
 ### Akun Uji Coba (Seeder)
 
 Setelah mengimpor `database/sapakreator_db.sql`, Anda dapat langsung masuk menggunakan akun bawaan berikut:
